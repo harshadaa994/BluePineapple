@@ -14,8 +14,10 @@ int main(){
         strcat(code, line);
     }
 
-    
-    for (int i = 0; code[i] != '\0';i++){
+    int currentLine = 0;
+    for (int i = 0; code[i] != '\0'; i++)
+    {
+
         if(code[i]=='(' || code[i]=='{'||code[i]=='['){
             stack[++top] = code[i];
         }
@@ -35,7 +37,7 @@ int main(){
                 printf("Syntax Error\n");
                 return -1;
             }
-        }  
+        }
     }
 
     // when opening bracket is never closed

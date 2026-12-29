@@ -19,7 +19,7 @@ int main(){
             ans = (ans * (i-j) / j);
         }
         printf("\n");
-    }
+    } 
 
         return 0;
 }
