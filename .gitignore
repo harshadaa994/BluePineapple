@@ -1,1 +1,7 @@
 git-practice-team-b/
+DS_Store
+.vscode/
+*.out
+*.dSYM/
+7-Programs-Assignment/InsertionSortVisualisation.DS_Store
+.DS_Store
